@@ -1,0 +1,409 @@
+warning: could not open directory 'Configuración local/': Permission denied
+warning: could not open directory 'Cookies/': Permission denied
+warning: could not open directory 'Datos de programa/': Permission denied
+warning: could not open directory 'Documents/Mi música/': Permission denied
+warning: could not open directory 'Documents/Mis imágenes/': Permission denied
+warning: could not open directory 'Documents/Mis vídeos/': Permission denied
+warning: could not open directory 'Documents/My Music/': Permission denied
+warning: could not open directory 'Documents/My Pictures/': Permission denied
+warning: could not open directory 'Documents/My Videos/': Permission denied
+warning: could not open directory 'Entorno de red/': Permission denied
+warning: could not open directory 'Impresoras/': Permission denied
+warning: could not open directory 'Menú Inicio/': Permission denied
+warning: could not open directory 'Mis documentos/': Permission denied
+warning: could not open directory 'Plantillas/': Permission denied
+warning: could not open directory 'Reciente/': Permission denied
+warning: could not open directory 'SendTo/': Permission denied
+On branch main
+Changes not staged for commit:
+  (use "git add/rm <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        deleted:    ../e-commerce-main/.gitignore
+        deleted:    ../e-commerce-main/README.md
+        deleted:    ../e-commerce-main/demo/.gitattributes
+        deleted:    ../e-commerce-main/demo/.gitignore
+        deleted:    ../e-commerce-main/demo/.mvn/wrapper/maven-wrapper.properties
+        deleted:    ../e-commerce-main/demo/desktop.ini
+        deleted:    ../e-commerce-main/demo/mvnw
+        deleted:    ../e-commerce-main/demo/mvnw.cmd
+        deleted:    ../e-commerce-main/demo/pom.xml
+        deleted:    ../e-commerce-main/demo/src/main/java/com/tuempresa/appventas/AppVentasApplication.java
+        deleted:    ../e-commerce-main/demo/src/main/java/com/tuempresa/appventas/config/SecurityConfig.java
+        deleted:    ../e-commerce-main/demo/src/main/java/com/tuempresa/appventas/config/WebConfig.java
+        deleted:    ../e-commerce-main/demo/src/main/java/com/tuempresa/appventas/controller/ApelacionController.java
+        deleted:    ../e-commerce-main/demo/src/main/java/com/tuempresa/appventas/controller/AuthController.java
+        deleted:    ../e-commerce-main/demo/src/main/java/com/tuempresa/appventas/controller/DashboardController.java
+        deleted:    ../e-commerce-main/demo/src/main/java/com/tuempresa/appventas/controller/FavoritoController.java
+        deleted:    ../e-commerce-main/demo/src/main/java/com/tuempresa/appventas/controller/HistorialController.java
+        deleted:    ../e-commerce-main/demo/src/main/java/com/tuempresa/appventas/controller/IncidenciaController.java
+        deleted:    ../e-commerce-main/demo/src/main/java/com/tuempresa/appventas/controller/MensajeController.java
+        deleted:    ../e-commerce-main/demo/src/main/java/com/tuempresa/appventas/controller/ProductoController.java
+        deleted:    ../e-commerce-main/demo/src/main/java/com/tuempresa/appventas/controller/ReporteController.java
+        deleted:    ../e-commerce-main/demo/src/main/java/com/tuempresa/appventas/controller/ServicioController.java
+        deleted:    ../e-commerce-main/demo/src/main/java/com/tuempresa/appventas/controller/UsuarioController.java
+        deleted:    ../e-commerce-main/demo/src/main/java/com/tuempresa/appventas/model/Apelacion.java
+        deleted:    ../e-commerce-main/demo/src/main/java/com/tuempresa/appventas/model/Favorito.java
+        deleted:    ../e-commerce-main/demo/src/main/java/com/tuempresa/appventas/model/Historial.java
+        deleted:    ../e-commerce-main/demo/src/main/java/com/tuempresa/appventas/model/Incidencia.java
+        deleted:    ../e-commerce-main/demo/src/main/java/com/tuempresa/appventas/model/Mensaje.java
+        deleted:    ../e-commerce-main/demo/src/main/java/com/tuempresa/appventas/model/Producto.java
+        deleted:    ../e-commerce-main/demo/src/main/java/com/tuempresa/appventas/model/Reporte.java
+        deleted:    ../e-commerce-main/demo/src/main/java/com/tuempresa/appventas/model/Servicio.java
+        deleted:    ../e-commerce-main/demo/src/main/java/com/tuempresa/appventas/model/Usuario.java
+        deleted:    ../e-commerce-main/demo/src/main/java/com/tuempresa/appventas/repository/ApelacionRepository.java
+        deleted:    ../e-commerce-main/demo/src/main/java/com/tuempresa/appventas/repository/FavoritoRepository.java
+        deleted:    ../e-commerce-main/demo/src/main/java/com/tuempresa/appventas/repository/HistorialRepository.java
+        deleted:    ../e-commerce-main/demo/src/main/java/com/tuempresa/appventas/repository/IncidenciaRepository.java
+        deleted:    ../e-commerce-main/demo/src/main/java/com/tuempresa/appventas/repository/MensajeRepository.java
+        deleted:    ../e-commerce-main/demo/src/main/java/com/tuempresa/appventas/repository/ProductoRepository.java
+        deleted:    ../e-commerce-main/demo/src/main/java/com/tuempresa/appventas/repository/ReporteRepository.java
+        deleted:    ../e-commerce-main/demo/src/main/java/com/tuempresa/appventas/repository/ServicioRepository.java
+        deleted:    ../e-commerce-main/demo/src/main/java/com/tuempresa/appventas/repository/UsuarioRepository.java
+        deleted:    ../e-commerce-main/demo/src/main/java/com/tuempresa/appventas/service/ApelacionService.java
+        deleted:    ../e-commerce-main/demo/src/main/java/com/tuempresa/appventas/service/EmailService.java
+        deleted:    ../e-commerce-main/demo/src/main/java/com/tuempresa/appventas/service/FavoritoService.java
+        deleted:    ../e-commerce-main/demo/src/main/java/com/tuempresa/appventas/service/HistorialService.java
+        deleted:    ../e-commerce-main/demo/src/main/java/com/tuempresa/appventas/service/IncidenciaService.java
+        deleted:    ../e-commerce-main/demo/src/main/java/com/tuempresa/appventas/service/MensajeService.java
+        deleted:    ../e-commerce-main/demo/src/main/java/com/tuempresa/appventas/service/ProductoService.java
+        deleted:    ../e-commerce-main/demo/src/main/java/com/tuempresa/appventas/service/ReporteService.java
+        deleted:    ../e-commerce-main/demo/src/main/java/com/tuempresa/appventas/service/ServicioService.java
+        deleted:    ../e-commerce-main/demo/src/main/java/com/tuempresa/appventas/service/UsuarioService.java
+        deleted:    ../e-commerce-main/demo/src/main/java/com/tuempresa/appventas/util/JwtUtil.java
+        deleted:    ../e-commerce-main/demo/src/main/resources/application.properties
+        deleted:    ../e-commerce-main/demo/src/test/java/com/tuempresa/appventas/DemoApplicationTests.java
+        deleted:    ../e-commerce-main/demo/uploads/productos/1763271290469_0acf2f66-b046-441a-b5f9-29a6b28a276e.jpg
+        deleted:    ../e-commerce-main/demo/uploads/productos/1763273820188_8d8893ce-1bbb-405b-8249-7cbea9094466.jpg
+        deleted:    ../e-commerce-main/demo/uploads/productos/1763273820188_99652e14-0f8e-47cd-a681-460923ca8032.jpg
+        deleted:    ../e-commerce-main/demo/uploads/productos/1763273820188_a47a64ac-5149-42ce-87da-5164ae449812.jpg
+        deleted:    ../e-commerce-main/demo/uploads/productos/1763273820188_f39abe44-c972-4932-a0a7-0f719df32b5f.jpg
+        deleted:    ../e-commerce-main/demo/uploads/productos/1763273820194_26e105a1-a4f7-4275-9556-c52b32806d00.jpg
+        deleted:    ../e-commerce-main/demo/uploads/productos/1763281348420_04e4bb6a-5bad-453f-88a2-9b07cfe105ae.jpg
+        deleted:    ../e-commerce-main/demo/uploads/productos/1763314570273_b894e4c5-4f82-42bc-bc1f-84ad031c7f20.jpg
+        deleted:    ../e-commerce-main/demo/uploads/productos/1763314570279_d75ea3fa-5d0b-44f4-bde3-6bb09eaa803f.jpg
+        deleted:    ../e-commerce-main/demo/uploads/productos/1763314570281_0c5f5ee6-57be-4679-a4de-7c0fdf70d23c.jpg
+        deleted:    ../e-commerce-main/demo/uploads/productos/1763314570281_5a9f9c97-98b5-46a4-8a14-a8f726e4f7b5.jpg
+        deleted:    ../e-commerce-main/demo/uploads/productos/1763314570283_399b7c53-222a-469f-a967-236a05904c07.jpg
+        deleted:    ../e-commerce-main/demo/uploads/productos/1763330382274_7c17c454-aa23-41a0-84c6-e51bff914370.jpg
+        deleted:    ../e-commerce-main/demo/uploads/productos/1763348638243_2c4c9d1d-7524-4d8e-aba1-eba2a45b17b2.jpg
+        deleted:    ../e-commerce-main/demo/uploads/productos/1763352415670_41d5b3f3-b900-4576-9bb3-4f1db0e0bcb6.jpg
+        deleted:    ../e-commerce-main/demo/uploads/productos/1763352415679_9f7b1399-95f1-45b1-bf00-c98df1ad5dcb.jpg
+        deleted:    ../e-commerce-main/demo/uploads/productos/1763352415683_e876c584-3837-440d-b4e1-9e72dd802210.jpg
+        deleted:    ../e-commerce-main/demo/uploads/productos/1763352415684_07153834-8ee6-4f07-a980-dccccb6cee9e.jpg
+        deleted:    ../e-commerce-main/demo/uploads/productos/1763352415684_839bb49c-e904-407b-b52d-b451848850f0.jpg
+        deleted:    ../e-commerce-main/demo/uploads/productos/1763939326465_0a5475ac-ba80-4ec9-83d0-d8f57c0c34f3.jpg
+        deleted:    ../e-commerce-main/demo/uploads/servicios/1b25ec98-9ae7-48c0-aa8d-8fa556cc99b3_images.jpg
+        deleted:    ../e-commerce-main/demo/uploads/servicios/3cbcf6aa-a72e-4736-a139-fd9aca46faf6_images (1).jpg
+        deleted:    ../e-commerce-main/demo/uploads/servicios/40d07b33-3a85-44a2-a3f1-af052163d9c8_images (2).jpg
+        deleted:    ../e-commerce-main/demo/uploads/servicios/48375cd4-5d62-4939-8e5b-0c90026acf53_images.jpg
+        deleted:    ../e-commerce-main/demo/uploads/servicios/5300e413-7599-406d-95cb-a951803fff9a_images.jpg
+        deleted:    ../e-commerce-main/demo/uploads/servicios/55ff622f-b655-44c4-b2a4-2cb771a6c8fc_profesor-de-matematicas-home-03.jpg
+        deleted:    ../e-commerce-main/demo/uploads/servicios/5e70267c-6fdf-4bd6-8ce4-59da311cf5aa_images (3).jpg
+        deleted:    ../e-commerce-main/demo/uploads/servicios/b5fb1047-50fb-4005-94de-9efadd960ae3_images (3).jpg
+        deleted:    ../e-commerce-main/demo/uploads/servicios/bf528e1a-3190-495f-b9d0-3e4aa9f59d12_images.jpg
+        deleted:    ../e-commerce-main/demo/uploads/servicios/cab977c3-95c5-4001-8213-6c5261b99cfa_profesor-de-matematicas-home-03.jpg
+        deleted:    ../e-commerce-main/demo/uploads/servicios/d416ed61-fdd6-4495-9776-c6bcd650b78f_images (2).jpg
+        deleted:    ../e-commerce-main/frontend/.gitignore
+        deleted:    ../e-commerce-main/frontend/README.md
+        deleted:    ../e-commerce-main/frontend/frontend/src/services/api.js
+        deleted:    ../e-commerce-main/frontend/package-lock.json
+        deleted:    ../e-commerce-main/frontend/package.json
+        deleted:    ../e-commerce-main/frontend/public/favicon.ico
+        deleted:    ../e-commerce-main/frontend/public/index.html
+        deleted:    ../e-commerce-main/frontend/public/logo192.png
+        deleted:    ../e-commerce-main/frontend/public/logo512.png
+        deleted:    ../e-commerce-main/frontend/public/manifest.json
+        deleted:    ../e-commerce-main/frontend/public/robots.txt
+        deleted:    ../e-commerce-main/frontend/src/App.css
+        deleted:    ../e-commerce-main/frontend/src/App.js
+        deleted:    ../e-commerce-main/frontend/src/App.test.js
+        deleted:    ../e-commerce-main/frontend/src/index.css
+        deleted:    ../e-commerce-main/frontend/src/index.js
+        deleted:    ../e-commerce-main/frontend/src/logo.svg
+        deleted:    ../e-commerce-main/frontend/src/pages/Catalogo.jsx
+        deleted:    ../e-commerce-main/frontend/src/pages/DashboardAdmin.jsx
+        deleted:    ../e-commerce-main/frontend/src/pages/DetalleProducto.jsx
+        deleted:    ../e-commerce-main/frontend/src/pages/DetalleServicio.jsx
+        deleted:    ../e-commerce-main/frontend/src/pages/EditarProducto.jsx
+        deleted:    ../e-commerce-main/frontend/src/pages/EditarServicio.jsx
+        deleted:    ../e-commerce-main/frontend/src/pages/Favoritos.jsx
+        deleted:    ../e-commerce-main/frontend/src/pages/GestionIncidencias.jsx
+        deleted:    ../e-commerce-main/frontend/src/pages/GestionUsuarios.jsx
+        deleted:    ../e-commerce-main/frontend/src/pages/Historial.jsx
+        deleted:    ../e-commerce-main/frontend/src/pages/LandingPage.jsx
+        deleted:    ../e-commerce-main/frontend/src/pages/Login.jsx
+        deleted:    ../e-commerce-main/frontend/src/pages/Mensajes.jsx
+        deleted:    ../e-commerce-main/frontend/src/pages/Perfil.jsx
+        deleted:    ../e-commerce-main/frontend/src/pages/Productos.jsx
+        deleted:    ../e-commerce-main/frontend/src/pages/PublicarProducto.jsx
+        deleted:    ../e-commerce-main/frontend/src/pages/PublicarProductoForm.jsx
+        deleted:    ../e-commerce-main/frontend/src/pages/PublicarServicioForm.jsx
+        deleted:    ../e-commerce-main/frontend/src/pages/RecuperarPassword.jsx
+        deleted:    ../e-commerce-main/frontend/src/pages/RegistrarModerador.jsx
+        deleted:    ../e-commerce-main/frontend/src/pages/SelectorModo.css
+        deleted:    ../e-commerce-main/frontend/src/pages/SelectorModo.jsx
+        deleted:    ../e-commerce-main/frontend/src/pages/VerificarEmail.jsx
+        deleted:    ../e-commerce-main/frontend/src/reportWebVitals.js
+        deleted:    ../e-commerce-main/frontend/src/services/api.js
+        deleted:    ../e-commerce-main/frontend/src/setupTests.js
+        modified:   ../proyecto/.gitignore
+        deleted:    ../proyecto/demo/.gitattributes
+        deleted:    ../proyecto/demo/.gitignore
+        modified:   ../proyecto/demo/pom.xml
+        modified:   ../proyecto/demo/src/main/java/com/tuempresa/appventas/config/SecurityConfig.java
+        modified:   ../proyecto/demo/src/main/java/com/tuempresa/appventas/controller/MensajeController.java
+        modified:   ../proyecto/demo/src/main/java/com/tuempresa/appventas/controller/ProductoController.java
+        modified:   ../proyecto/demo/src/main/java/com/tuempresa/appventas/controller/ServicioController.java
+        modified:   ../proyecto/demo/src/main/java/com/tuempresa/appventas/controller/UsuarioController.java
+        modified:   ../proyecto/demo/src/main/java/com/tuempresa/appventas/model/Mensaje.java
+        modified:   ../proyecto/demo/src/main/java/com/tuempresa/appventas/model/Producto.java
+        modified:   ../proyecto/demo/src/main/java/com/tuempresa/appventas/model/Servicio.java
+        modified:   ../proyecto/demo/src/main/java/com/tuempresa/appventas/model/Usuario.java
+        modified:   ../proyecto/demo/src/main/java/com/tuempresa/appventas/repository/FavoritoRepository.java
+        modified:   ../proyecto/demo/src/main/java/com/tuempresa/appventas/repository/MensajeRepository.java
+        modified:   ../proyecto/demo/src/main/java/com/tuempresa/appventas/service/EmailService.java
+        modified:   ../proyecto/demo/src/main/java/com/tuempresa/appventas/service/IncidenciaService.java
+        modified:   ../proyecto/demo/src/main/java/com/tuempresa/appventas/service/MensajeService.java
+        modified:   ../proyecto/demo/src/main/java/com/tuempresa/appventas/service/ProductoService.java
+        modified:   ../proyecto/demo/src/main/java/com/tuempresa/appventas/service/ReporteService.java
+        modified:   ../proyecto/demo/src/main/java/com/tuempresa/appventas/service/ServicioService.java
+        modified:   ../proyecto/demo/src/main/java/com/tuempresa/appventas/service/UsuarioService.java
+        deleted:    ../proyecto/frontend/.gitignore
+        modified:   ../proyecto/frontend/package-lock.json
+        modified:   ../proyecto/frontend/package.json
+        modified:   ../proyecto/frontend/public/index.html
+        modified:   ../proyecto/frontend/src/App.js
+        modified:   ../proyecto/frontend/src/pages/Catalogo.jsx
+        modified:   ../proyecto/frontend/src/pages/DashboardAdmin.jsx
+        modified:   ../proyecto/frontend/src/pages/DetalleProducto.jsx
+        modified:   ../proyecto/frontend/src/pages/DetalleServicio.jsx
+        modified:   ../proyecto/frontend/src/pages/EditarProducto.jsx
+        modified:   ../proyecto/frontend/src/pages/EditarServicio.jsx
+        modified:   ../proyecto/frontend/src/pages/Favoritos.jsx
+        modified:   ../proyecto/frontend/src/pages/GestionIncidencias.jsx
+        modified:   ../proyecto/frontend/src/pages/GestionUsuarios.jsx
+        modified:   ../proyecto/frontend/src/pages/Historial.jsx
+        modified:   ../proyecto/frontend/src/pages/LandingPage.jsx
+        modified:   ../proyecto/frontend/src/pages/Login.jsx
+        modified:   ../proyecto/frontend/src/pages/Mensajes.jsx
+        modified:   ../proyecto/frontend/src/pages/Perfil.jsx
+        modified:   ../proyecto/frontend/src/pages/Productos.jsx
+        modified:   ../proyecto/frontend/src/pages/PublicarProducto.jsx
+        modified:   ../proyecto/frontend/src/pages/PublicarProductoForm.jsx
+        modified:   ../proyecto/frontend/src/pages/PublicarServicioForm.jsx
+        modified:   ../proyecto/frontend/src/pages/RecuperarPassword.jsx
+        modified:   ../proyecto/frontend/src/pages/RegistrarModerador.jsx
+        deleted:    ../proyecto/frontend/src/pages/SelectorModo.css
+        modified:   ../proyecto/frontend/src/pages/SelectorModo.jsx
+        modified:   ../proyecto/frontend/src/pages/VerificarEmail.jsx
+        modified:   ../proyecto/frontend/src/services/api.js
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        ../../.VirtualBox/
+        ../../.bash_history
+        ../../.cache/
+        ../../.config/
+        ../../.docker/
+        ../../.eclipse/
+        ../../.gitconfig
+        ../../.gitignore
+        ../../.idea/
+        ../../.jdks/
+        ../../.lesshst
+        ../../.m2/
+        ../../.matplotlib/
+        ../../.nbi/
+        ../../.node_repl_history
+        ../../.p2/
+        ../../.packettracer
+        ../../.python_history
+        ../../.skiko/
+        ../../.ssh/
+        ../../.viminfo
+        ../../.vscode/
+        ../../AppData/
+        ../../Cisco Packet Tracer 8.2.2/
+        ../../Contacts/
+        ../../Documentos/
+        ../11.10.2 - Packet Tracer.rar
+        ../12.9.1 Packet Tracer.rar
+        ../12.9.1 Packet Tracer/
+        ../13.3.2 - Packet Tracer.pdf
+        "../1468-Texto del art\303\255culo-2877-1-10-20241119.pdf"
+        ../15.4.8-lab---observe-dns-resolution_es-XL(1).rar
+        ../5af37bae-e04f-4d20-964b-24ee6903f721_PRUEBA_DE_MODELAMIENTO_.pdf
+        ../71uOLjfnzRL._AC_SL1500_.jpg
+        ../APE 4 (1).pdf
+        ../APE 4 (2).pdf
+        ../APE 4 (3).pdf
+        ../APE 4 (4).pdf
+        ../APE 4.pdf
+        ../APE. ED 4. study case. Relationships among People in a Social Network (1).pdf
+        ../APE. ED 4. study case. Relationships among People in a Social Network (2).pdf
+        ../APE. ED 4. study case. Relationships among People in a Social Network.pdf
+        ../APE2-Datos-TowerDefense.pdf
+        ../APE3 Grupo C (1).pdf
+        ../APE3 Grupo C.pdf
+        ../APE4MOD.docx
+        "../Act\303\272a como investigador acad\303\251mico especializado en.docx"
+        "../Act\303\272a como investigador acad\303\251mico especializado en.pdf"
+        ../Ape4.rar
+        ./
+        ../Arbol-Binario-de-Busqueda-BST.pptx
+        ../Arbol-Binario-de-Busqueda-BST1.0.pptx
+        ../BST .PERPLEXITY.docx
+        ../BST .PERPLEXITY.pdf
+        ../BST-Informe-Academico.pdf
+        ../Binary Search Tree. inf.pdf
+        ../Binary Search Tree..pdf
+        ../Binary Search Tree.metodos.pdf
+        ../CODIGOSDATOS.docx
+        "../Caracter\303\255sticas del \303\201rbol Binario de B\303\272squeda.docx"
+        "../Caracter\303\255sticas del \303\201rbol Binario de B\303\272squeda.pdf"
+        ../Consulta grafos/
+        ../Copia de frecuencias_con_tablas.xlsx
+        ../CorrelacionSpearman.omv
+        ../DATOSArbol.docx
+        ../DATOSArbol.pdf
+        "../Documento P\303\263ster cient\303\255fico Simple Azul OK.pdf"
+        ../EMILIO ALEXANDER ABRIL LARA_233078_0.pdf
+        "../Efecto del consumo de m\303\272sica durante el estudio en el nivel de concentraci\303\263n de los estudiantes de la FISEI (Respuestas).xlsx"
+        ../EmilioAbril.docx
+        ../EmilioAbril.pdf
+        ../Estadistica Presentacion.pdf
+        ../Estadsitica Jamovi.omv
+        ../FCP-CPC-CASA ADRIAN.pdf
+        ../FORMATO-ENVIO-ARTICULO PERFILES[1] (1).docx
+        ../FORMATO-ENVIO-ARTICULO PERFILES[1].docx
+        ../FORMATO-ENVIO-ARTICULO PERFILES[1][1] Estadistica (1).docx
+        ../FORMATO-ENVIO-ARTICULO PERFILES[1][1] Estadistica.docx
+        ../GUIA-APE4-PROBALIDAD Y ESTADISTICA.pdf
+        ../Grupo 1 - Binary Search Tree.pdf
+        ../GuiaPracticasPAE.pdf
+        ../ITN_Module_16.pptx
+        ../Imagen de WhatsApp 2025-11-13 a las 07.48.27_4c17c8c3.jpg
+        ../Imagen de WhatsApp 2025-11-24 a las 07.39.05_d339fe0b.jpg
+        "../LIND 15 ed Estad\303\254stica.pdf"
+        ../MDS/
+        "../M\303\263dulo 14 Capa de transporte.rar"
+        ../PM1.pdf
+        ../PM2.pdf
+        ../PM3.pdf
+        ../PM4.pdf
+        ../PM5.pdf
+        ../PM6.pdf
+        ../Prueba de U  (1).xlsx
+        ../Prueba de U .xlsx
+        ../VIDEOS ECLIPSE/
+        ../VideosMDS.rar
+        ../WorkspacePracticas.rar
+        ../WorkspacePracticas.zip
+        ../WorkspacePracticas/
+        ../a9eae369-8fbf-4186-8864-3158fd9e1117_MODELO_MDE_APE_4.pdf
+        ../ac9f3c55bcbd06517741ec04222fce05.jpg
+        ../analisis_musica - copia.xlsx
+        ../analisis_musica.xlsx
+        ../audifonos.jpg
+        ../b05efe91-74cf-42c1-ba4a-e49984c86a7f_PRUEBA_DE_MODELAMIENTO_.pdf
+        ../daeacccd-d42a-4f21-bb35-735d183c6f57_MODELO_MDE_APE_4.pdf
+        ../desktop.ini
+        ../document.pdf
+        ../e17ab6a9-afaa-40c4-8cf7-9b4238ccde1f_CAPTURAS_DEL_PROYECTO.pdf
+        "../formato_ejecuci\303\223n_gu\303\215as_ape_estudiantes (1).docx"
+        "../formato_ejecuci\303\223n_gu\303\215as_ape_estudiantes SW4.docx"
+        "../formato_ejecuci\303\223n_gu\303\215as_ape_estudiantes.docx"
+        ../frecuencias_con_tablas (1).xlsx
+        ../frecuencias_con_tablas (2).xlsx
+        ../frecuencias_con_tablas (3).xlsx
+        ../frecuencias_con_tablas (4).xlsx
+        ../frecuencias_con_tablas (5).xlsx
+        ../frecuencias_con_tablas.xlsx
+        ../frecuencias_con_tablas_corrected.xlsx
+        ../imagenes APE4 MODELAMIENTO.docx
+        ../ipad.jpg
+        ../iphone-16-launch-purple.jpg
+        ../pexels-kindelmedia-7667932.jpg
+        ../proyecto/IMPLEMENTACION_ENVIO_IMAGENES.md
+        ../proyecto/Imagen de WhatsApp 2025-11-24 a las 07.39.05_521ff3ec.jpg
+        ../proyecto/demo/check_valoraciones.sql
+        ../proyecto/demo/migration_add_deuna_to_usuarios.sql
+        ../proyecto/demo/migration_add_image_url.sql
+        ../proyecto/demo/migration_add_valoraciones.sql
+        ../proyecto/demo/src/main/java/com/tuempresa/appventas/config/DataInitializer.java
+        ../proyecto/demo/src/main/java/com/tuempresa/appventas/config/JwtAuthenticationFilter.java
+        ../proyecto/demo/src/main/java/com/tuempresa/appventas/config/WebSocketConfig.java
+        ../proyecto/demo/src/main/java/com/tuempresa/appventas/controller/CarritoController.java
+        ../proyecto/demo/src/main/java/com/tuempresa/appventas/controller/PedidoController.java
+        ../proyecto/demo/src/main/java/com/tuempresa/appventas/controller/ValoracionController.java
+        ../proyecto/demo/src/main/java/com/tuempresa/appventas/model/Carrito.java
+        ../proyecto/demo/src/main/java/com/tuempresa/appventas/model/DetallePedido.java
+        ../proyecto/demo/src/main/java/com/tuempresa/appventas/model/ItemCarrito.java
+        ../proyecto/demo/src/main/java/com/tuempresa/appventas/model/Pedido.java
+        ../proyecto/demo/src/main/java/com/tuempresa/appventas/model/Valoracion.java
+        ../proyecto/demo/src/main/java/com/tuempresa/appventas/repository/CarritoRepository.java
+        ../proyecto/demo/src/main/java/com/tuempresa/appventas/repository/DetallePedidoRepository.java
+        ../proyecto/demo/src/main/java/com/tuempresa/appventas/repository/ItemCarritoRepository.java
+        ../proyecto/demo/src/main/java/com/tuempresa/appventas/repository/PedidoRepository.java
+        ../proyecto/demo/src/main/java/com/tuempresa/appventas/repository/ValoracionRepository.java
+        ../proyecto/demo/src/main/java/com/tuempresa/appventas/security/
+        ../proyecto/demo/src/main/java/com/tuempresa/appventas/service/CarritoService.java
+        ../proyecto/demo/src/main/java/com/tuempresa/appventas/service/PedidoService.java
+        ../proyecto/demo/src/main/java/com/tuempresa/appventas/service/ValoracionService.java
+        ../proyecto/demo/src/main/resources/cleanup.sql
+        ../proyecto/demo/src/main/resources/static/
+        ../proyecto/deploy.sh
+        ../proyecto/docs/
+        ../proyecto/frontend/src/hooks/
+        ../proyecto/frontend/src/pages/Carrito.jsx
+        ../proyecto/frontend/src/pages/GestionProductos.jsx
+        ../proyecto/frontend/src/pages/MisCompras.jsx
+        ../proyecto/frontend/src/pages/MisVentas.jsx
+        ../proyecto/frontend/src/pages/PerfilPublico.jsx
+        ../proyecto/frontend/src/pages/ProcesoPago.jsx
+        ../proyecto/nginx.conf
+        ../runtime-EclipseApplication/
+        ../study case. Binary Search Tree (1).pdf
+        ../study case. Binary Search Tree.pdf
+        ../tabla t PP.pdf
+        ../tabla z PP.pdf
+        ../tabla-prueba-u-1.pdf
+        ../~$ABAJO FINAL .01.docx
+        ../~$III.docx
+        ../~$MN Biblioteca.docx
+        ../~$RMATO DE TRABAJO FINAL diferencial IIp.docx
+        "../~$antilla Especificaci\303\263n Casos de Uso Vacia - copia.docx"
+        "../~$ja Membretada Matem\303\241tica (1).docx"
+        "../~$mulaci\303\263n de un Proceso de Conteo de 0 hasta NA Utilizando CPU-OS Simulator.docx"
+        ../~$oyecto de Calculo.Sw1.docx
+        ../~$stemas op informe IEEE.doc
+        ../~$tegralesdobles (1).docx
+        ../~WRL0001.tmp
+        ../~WRL3193.tmp
+        ../../Favorites/
+        "../../Formulario_104_Autom\303\241tico.xlsx"
+        ../../Links/
+        ../../Music/
+        ../../NTUSER.DAT
+        ../../NTUSER.DAT{2ad838bc-efea-11ee-a54d-000d3a94eaa1}.TM.blf
+        ../../NTUSER.DAT{2ad838bc-efea-11ee-a54d-000d3a94eaa1}.TMContainer00000000000000000001.regtrans-ms
+        ../../NTUSER.DAT{2ad838bc-efea-11ee-a54d-000d3a94eaa1}.TMContainer00000000000000000002.regtrans-ms
+        ../../OneDrive/
+        ../../Saved Games/
+        ../../Searches/
+        ../../Sti_Trace.log
+        ../../Videos/
+        ../../VirtualBox VMs/
+        ../../WebstormProjects/
+        ../../java_error_in_idea.hprof
+        ../../java_error_in_pycharm.hprof
+        ../../jcef_11048.log
+        ../../jcef_19884.log
+        ../../jcef_23820.log
+        ../../jcef_36020.log
+        ../../ntuser.dat.LOG1
+        ../../ntuser.dat.LOG2
+        ../../ntuser.ini
+        ../../package-lock.json
+        ../../package.json
+        ../../pseint/
+no changes added to commit (use "git add" and/or "git commit -a")
